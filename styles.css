@@ -1,6 +1,6 @@
 *{box-sizing:border-box;margin:0}html,body{height:100%;overflow:hidden}
 /* Add your picture to this folder with the name my-background.jpg */
-main{position:relative;width:100vw;height:100dvh;background:url(background.jpg) center/cover no-repeat,#1680df}
+main{position:relative;width:100vw;height:100dvh;background:url(background.png) center/cover no-repeat,#1680df}
 .stage{position:absolute;left:50%;bottom:0;transform:translateX(-50%);height:min(77dvh,50vw);aspect-ratio:1200/751}
 .breathe{position:absolute;inset:0;transform-origin:50% 100%;animation:breathe 3.8s ease-in-out infinite}
 .breathe img,#fallback{position:absolute;width:100%;height:100%}
